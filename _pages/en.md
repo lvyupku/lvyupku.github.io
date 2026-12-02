@@ -193,6 +193,10 @@ lang: en
 <h3 style="font-size: 16px; line-height: 1.4; margin: 20px 0 12px;">Conference Papers</h3>
 <ol>
 <li style="font-size: 13px; line-height: 1.5; margin-bottom: 12px;">
+  <div style="font-size: 13px; line-height: 1.5;"><strong>CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation</strong>. <em>AAAI 2027</em>.</div>
+  <div style="font-size: 13px; line-height: 1.5;">Qianying Liu, Zhuo He, Nanqing Guo, Zhongfei Qing, Wanxuan Ru, Xiaojian Yuan, Yiran Guo, <strong>Yu Lu</strong>, Paul Henderson</div>
+</li>
+<li style="font-size: 13px; line-height: 1.5; margin-bottom: 12px;">
   <div style="font-size: 13px; line-height: 1.5;"><strong>MorphoCrossFormer: Context-Aware Semi-Supervised Segmentation of Fetal Heart Rate Signals for Intrapartum Monitoring</strong>. <em>BIBM 2026 Regular Paper</em>.</div>
   <div style="font-size: 13px; line-height: 1.5;">Qiong Zhu, Liangkun Ma, <strong>Yu Lu</strong><sup>*</sup></div>
 </li>
