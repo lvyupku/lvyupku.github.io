@@ -230,11 +230,11 @@ lang: en
   <div style="font-size: 13px; line-height: 1.5;">Wei Zhang, Ziqi Lin, Chenxi Liu, Liyilei Su, <strong>Yu Lu</strong>, Bingding Huang</div>
 </li>
 <li style="font-size: 13px; line-height: 1.5; margin-bottom: 12px;">
-  <div style="font-size: 13px; line-height: 1.5;"><strong>Object-Centric State-Guided SAM for Temporally Coherent Multi-Object Segmentation in Complex Underwater Environments</strong>. <em>IROS 2026</em>.</div>
+  <div style="font-size: 13px; line-height: 1.5;"><strong>Object-Centric State-Guided SAM for Temporally Coherent Multi-Object Segmentation in Complex Underwater Environments</strong>. <em>IROS 2026</em>. <a href="https://doi.org/10.1109/IROS61738.2026.11776913" target="_blank" rel="noopener noreferrer">[paper]</a></div>
   <div style="font-size: 13px; line-height: 1.5;">Wenbin Feng, <strong>Yu Lu</strong><sup>*</sup>, Yuetong Lin, Meng Li, Qiang Li</div>
 </li>
 <li style="font-size: 13px; line-height: 1.5; margin-bottom: 12px;">
-  <div style="font-size: 13px; line-height: 1.5;"><strong>A Conformal Selective Diagnosis Framework for Reliable Bearing Fault Identification Under Domain Shift</strong>. <em>SMC 2026</em>.</div>
+  <div style="font-size: 13px; line-height: 1.5;"><strong>A Conformal Selective Diagnosis Framework for Reliable Bearing Fault Identification Under Domain Shift</strong>. <em>SMC 2026</em>. <a href="https://doi.org/10.1109/SMC63593.2026.11788660" target="_blank" rel="noopener noreferrer">[paper]</a></div>
   <div style="font-size: 13px; line-height: 1.5;">Xi Yu<sup>#</sup>, Haotong Luan<sup>#</sup>, Keyi Chen<sup>#</sup>, Anran Lu, Hongtao Zhang, <strong>Yu Lu</strong><sup>*</sup>, Jianwu Chen<sup>*</sup>, Yuan Gao<sup>*</sup></div>
 </li>
 <li style="font-size: 13px; line-height: 1.5; margin-bottom: 12px;">
