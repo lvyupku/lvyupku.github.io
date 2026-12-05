@@ -30,14 +30,14 @@ redirect_from:
 </ul>
 <h2 id="news" style="font-size: 18px; line-height: 1.4; margin: 24px 0 12px;">News · 最新动态</h2>
 <ul style="font-size: 13px; line-height: 1.7; padding-left: 22px;">
-<li style="font-size: 13px; margin-bottom: 7px;">[12/2026] 1 paper accepted by <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener noreferrer">AAAI 2027</a> (acceptance rate: 5,545/42,024 = 13.2%)</li>
+<li style="font-size: 13px; margin-bottom: 7px;">[12/2026] 1 paper accepted by <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener noreferrer">AAAI 2027</a></li>
 <li style="font-size: 13px; margin-bottom: 7px;">[10/2026] 1 poster paper accepted by <a href="https://www3.cs.stonybrook.edu/~bibm2026/" target="_blank" rel="noopener noreferrer">BIBM 2026</a></li>
 <li style="font-size: 13px; margin-bottom: 7px;">[10/2026] 1 workshop paper accepted by <a href="https://www3.cs.stonybrook.edu/~bibm2026/" target="_blank" rel="noopener noreferrer">BIBM 2026</a>（本科生一作×1）</li>
 <li style="font-size: 13px; margin-bottom: 7px;">[10/2026] 1 paper accepted by <a href="https://ivcnz.github.io/" target="_blank" rel="noopener noreferrer">IVCNZ 2026</a></li>
 <li style="font-size: 13px; margin-bottom: 7px;">[10/2026] 1 paper accepted by <a href="https://www.sciencedirect.com/journal/internet-of-things" target="_blank" rel="noopener noreferrer">Internet of Things</a></li>
-<li style="font-size: 13px; margin-bottom: 7px;">[09/2026] 6 <strong>regular</strong> papers accepted by <a href="https://www3.cs.stonybrook.edu/~bibm2026/" target="_blank" rel="noopener noreferrer">BIBM 2026</a> (acceptance rate: 480/2,463 = 19.48%)（硕士生一作×3）</li>
+<li style="font-size: 13px; margin-bottom: 7px;">[09/2026] 6 regular papers accepted by <a href="https://www3.cs.stonybrook.edu/~bibm2026/" target="_blank" rel="noopener noreferrer">BIBM 2026</a>（硕士生一作×3）</li>
 <li style="font-size: 13px; margin-bottom: 7px;">[08/2026] 1 paper accepted by <a href="https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control" target="_blank" rel="noopener noreferrer">Biomedical Signal Processing and Control</a></li>
-<li style="font-size: 13px; margin-bottom: 7px;">[06/2026] 1 paper accepted by <a href="https://2026.ieee-iros.org/" target="_blank" rel="noopener noreferrer">IROS 2026</a> (acceptance rate: 1,585/4,348 = 36%)（本科生一作）</li>
+<li style="font-size: 13px; margin-bottom: 7px;">[06/2026] 1 paper accepted by <a href="https://2026.ieee-iros.org/" target="_blank" rel="noopener noreferrer">IROS 2026</a>（本科生一作）</li>
 <li style="font-size: 13px; margin-bottom: 7px;">[02/2026] 1 paper accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221020" target="_blank" rel="noopener noreferrer">IEEE Journal of Biomedical and Health Informatics</a>（本科生一作）</li>
 <li style="font-size: 13px; margin-bottom: 7px;">[02/2026] 1 paper accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7" target="_blank" rel="noopener noreferrer">IEEE Transactions on Aerospace and Electronic Systems</a></li>
 <li style="font-size: 13px; margin-bottom: 7px;">[01/2026] 1 paper accepted by <a href="https://www.sciencedirect.com/journal/expert-systems-with-applications" target="_blank" rel="noopener noreferrer">Expert Systems With Applications</a></li>
