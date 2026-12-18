@@ -34,6 +34,7 @@ author_profile: true
 <h2 id="program-committees" style="font-size: 18px; line-height: 1.4; margin: 24px 0 12px;">国际学术会议程序委员会成员 (PC Member)</h2>
 <h3 style="font-size: 16px; line-height: 1.4; margin: 18px 0 10px;">2027</h3>
 <ul style="font-size: 13px; line-height: 1.6; padding-left: 24px;">
+<li style="font-size: 13px; line-height: 1.6; margin-bottom: 7px;"><div style="font-size: 13px;"><strong>36th International Joint Conference on Artificial Intelligence (IJCAI 2027)</strong></div><div style="font-size: 13px;">August 7-13, 2027, Kyoto, Japan</div></li>
 <li style="font-size: 13px; line-height: 1.6; margin-bottom: 7px;"><div style="font-size: 13px;"><strong>26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</strong></div><div style="font-size: 13px;">May 3-7, 2027, Hanoi, Vietnam</div></li>
 <li style="font-size: 13px; line-height: 1.6; margin-bottom: 7px;"><div style="font-size: 13px;"><strong>41st AAAI Conference on Artificial Intelligence (AAAI 2027)</strong></div><div style="font-size: 13px;">February 16-23, 2027, Montréal, Canada</div></li>
 </ul>
