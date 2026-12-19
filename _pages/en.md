@@ -194,7 +194,7 @@ lang: en
 <h3 style="font-size: 16px; line-height: 1.4; margin: 20px 0 12px;">Conference Papers</h3>
 <ol>
 <li style="font-size: 13px; line-height: 1.5; margin-bottom: 12px;">
-  <div style="font-size: 13px; line-height: 1.5;"><strong>CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation</strong>. <em>AAAI 2027</em>.</div>
+  <div style="font-size: 13px; line-height: 1.5;"><strong>CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation</strong>. <em>AAAI 2027</em>. <a href="https://arxiv.org/abs/2612.22630" target="_blank" rel="noopener noreferrer">[paper]</a></div>
   <div style="font-size: 13px; line-height: 1.5;">Qianying Liu<sup>*</sup>, Zhuo He<sup>*</sup>, Nanqing Guo, Zhongfei Qing, Wanxuan Ru, Xiaojian Yuan, Yiran Guo, <strong>Yu Lu<sup>†</sup></strong>, Paul Henderson<sup>†</sup></div>
 </li>
 <li style="font-size: 13px; line-height: 1.5; margin-bottom: 12px;">
